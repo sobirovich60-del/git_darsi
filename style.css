@@ -1,0 +1,153 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+.contacts h3{
+  text-align:center;
+  padding-bottom:10px;
+  color:darkgreen;
+  font-size:25px;}
+.contacts{
+  background-color:lightgreen;
+  padding:20px 40px;
+}
+.words{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:40px;
+}
+.items h3{
+  text-align:center;
+  padding-bottom:10px;
+  color:darkgreen;
+  font-size:25px;
+}
+ul{
+  display:flex;
+  gap:10px;
+  list-style: none;
+}
+ul a{
+  text-decoration:none;
+  color:black;
+}
+.navbar{
+  width:100%;
+  background-color:green;
+  height:60px;
+  display:flex;
+  text-align:center;
+  justify-content:space-between;
+  padding:15px;
+  box-shadow:0 2px 8px gray;
+  align-items:center;
+}
+.big{
+  background-color:lightgreen;
+  width:100%;
+  height:220px;
+}
+.about{
+  display:flex;
+  gap:10px;
+  font-family:Verdana;;
+}
+.about img{
+  margin-left:20px;
+  width:250px;
+}
+.big h3{
+  text-align:center;
+  padding-bottom:10px;
+  color:darkgreen;
+  font-size:25px;}
+.search{
+  display:flex;
+  gap:8px;
+  border:none;
+}
+.search button{
+  padding:3px;
+  border:none;
+  border-radius:0 12px 12px 0;
+  background-color:lightgreen;
+}
+.search input{
+  padding:3px;
+  border:none;
+  border-radius:12px 0 0 12px;
+}
+
+
+header{
+  width:100%;
+  height: 300px;
+  background-image: url("https://s.gotrip.lv/thumbs/202404/514/578/06058eff0f2719abc64ed69da104c9a9/514578.jpg");
+  background-size:cover;
+  background-position:center;
+  text-align:center;
+  justify-content:center;
+  align-items:center;
+  display:flex;
+  flex-direction:column;
+  color:white;
+  font-size:25px;
+  font-family:Verdana;
+}
+header button{
+  width:45px;
+  height:23px;
+  border:none;
+  border-radius:15px;
+  background-color:green;
+  color:white;
+}
+button{
+  cursor:pointer;
+}
+.items a{
+  text-decoration:none;
+  color:black;
+}
+.items img{
+  width:180px;
+  height:180px;
+  border-radius:10px;
+}
+.items{
+  gap:10px;
+  padding:10px;
+  width:100%;
+  height:320px;
+  background-color:lightgreen;
+}
+.container{
+  display:flex;
+  flex-direction:row;
+  flex-wrap:nowrap;
+  gap:10px;
+  align-items:center;
+  justify-content:center;
+  text-align:center;  
+}
+.card{
+  display:flex;
+  flex-direction:column;
+  text-align:center;
+  justify-content:center;
+  align-items:center;
+  width:200px;
+  height:250px;
+  background-color:yellow;
+  border-radius:15px;
+}
+.footer{
+  display:flex;
+  justify-content:center;
+  flex-direction:column;
+  align-items:center;
+  gap:30px;
+  padding:15px;
+  background-color:green;
+}
